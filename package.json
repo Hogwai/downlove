@@ -17,7 +17,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.1.1",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "rollup": "^4.70.2",
+    "rollup": "^5.0.1",
     "rollup-plugin-copy": "^3.5.0"
   },
   "dependencies": {
