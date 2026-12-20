@@ -15,7 +15,7 @@
     "icons": "node scripts/gen-icons.js"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.1.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
     "rollup": "^5.0.1",
     "rollup-plugin-copy": "^3.5.0"
